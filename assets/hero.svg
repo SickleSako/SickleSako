@@ -1,105 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="SickleSako — Software &amp; Systems Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="SickleSako — Learning by building, tinkering, and optimizing">
   <defs>
-    <!-- Canvas & Surface Gradients -->
+    <!-- Carbon Black & Subtle Crimson Surface Gradients -->
     <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#09070f"/>
-      <stop offset="52%" stop-color="#0d0917"/>
-      <stop offset="100%" stop-color="#120813"/>
+      <stop offset="0%" stop-color="#070709"/>
+      <stop offset="55%" stop-color="#0c0b0e"/>
+      <stop offset="100%" stop-color="#13090c"/>
     </linearGradient>
 
     <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.15"/>
-      <stop offset="28%" stop-color="#a855f7"/>
-      <stop offset="55%" stop-color="#ec4899"/>
-      <stop offset="80%" stop-color="#f43f5e"/>
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="58%" stop-color="#ff2a47"/>
+      <stop offset="85%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#ff2a47" stop-opacity="0.1"/>
     </linearGradient>
 
     <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#e9d5ff"/>
-      <stop offset="75%" stop-color="#fda4af"/>
-      <stop offset="100%" stop-color="#ffffff"/>
-    </linearGradient>
-
-    <linearGradient id="blade-grad" x1="0.1" y1="0.05" x2="0.9" y2="0.95">
-      <stop offset="0%" stop-color="#f5d0fe"/>
-      <stop offset="35%" stop-color="#a855f7"/>
-      <stop offset="72%" stop-color="#e11d48"/>
-      <stop offset="100%" stop-color="#fb7185"/>
+      <stop offset="68%" stop-color="#f4f4f5"/>
+      <stop offset="100%" stop-color="#fecdd3"/>
     </linearGradient>
 
     <linearGradient id="blade-inner" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1c1430"/>
-      <stop offset="100%" stop-color="#220e1a"/>
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#1b0c10"/>
     </linearGradient>
 
     <linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#f43f5e" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ff2a47" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff2a47" stop-opacity="0.95"/>
     </linearGradient>
 
     <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#141022" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#0d0a16" stop-opacity="0.96"/>
+      <stop offset="0%" stop-color="#111115" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#09090c" stop-opacity="0.98"/>
     </linearGradient>
 
-    <linearGradient id="bar-purple" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7c3aed"/>
-      <stop offset="100%" stop-color="#c084fc"/>
+    <linearGradient id="bar-white-red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ff2a47"/>
     </linearGradient>
 
     <linearGradient id="bar-red" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#be123c"/>
-      <stop offset="100%" stop-color="#fb7185"/>
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#ff3b57"/>
     </linearGradient>
 
-    <linearGradient id="bar-mix" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#a855f7"/>
-      <stop offset="100%" stop-color="#f43f5e"/>
+    <linearGradient id="bar-ice" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f4f4f5"/>
     </linearGradient>
 
     <linearGradient id="shimmer-grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#f43f5e" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ff2a47" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ff2a47" stop-opacity="0"/>
     </linearGradient>
 
     <!-- Ambient Radial Glows -->
-    <radialGradient id="glow-purple" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#7e22ce" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#09070f" stop-opacity="0"/>
+    <radialGradient id="glow-red" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#991b1b" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="glow-red" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#be123c" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#09070f" stop-opacity="0"/>
+    <radialGradient id="glow-white" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="60%" stop-color="#e4e4e7" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="emblem-halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.30"/>
-      <stop offset="50%" stop-color="#f43f5e" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#09070f" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ff2a47" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
     </radialGradient>
 
     <!-- Crisp Dot Grid -->
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#c4b5fd" fill-opacity="0.08"/>
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+
+    <!-- Subtle CRT scanlines for Mini Pong -->
+    <pattern id="crt-lines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
     </pattern>
 
     <clipPath id="frame-clip">
-      <rect x="0" y="0" width="900" height="320" rx="16"/>
+      <rect x="0" y="0" width="900" height="330" rx="16"/>
     </clipPath>
 
     <clipPath id="mini-card-clip">
-      <rect x="614" y="64" width="256" height="222" rx="12"/>
+      <rect x="612" y="60" width="262" height="246" rx="12"/>
     </clipPath>
 
-    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <clipPath id="pong-clip">
+      <rect x="626" y="104" width="234" height="96" rx="8"/>
+    </clipPath>
+
+    <clipPath id="term-clip">
+      <rect x="224" y="248" width="332" height="30"/>
+    </clipPath>
+
+    <filter id="red-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="white-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -111,212 +124,248 @@
     .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
     .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
-    .spin-slow { transform-origin: 106px 175px; animation: spin 26s linear infinite; }
-    .spin-rev  { transform-origin: 106px 175px; animation: spinRev 18s linear infinite; }
-    .float-emblem { animation: floatY 5.5s ease-in-out infinite; }
-    .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
-    .blink-cursor { animation: blink 1.05s steps(1, end) infinite; }
+    .spin-slow { transform-origin: 104px 182px; animation: spin 24s linear infinite; }
+    .spin-rev  { transform-origin: 104px 182px; animation: spinRev 16s linear infinite; }
+    .float-emblem { animation: floatY 5s ease-in-out infinite; }
+    .pulse-dot { animation: pulseDot 1.9s ease-in-out infinite; }
+    .blink-fast { animation: blink 1s steps(1, end) infinite; }
 
-    .eq1 { transform-origin: 642px 248px; animation: eqA 1.4s ease-in-out infinite; }
-    .eq2 { transform-origin: 652px 248px; animation: eqB 1.1s ease-in-out infinite 0.15s; }
-    .eq3 { transform-origin: 662px 248px; animation: eqC 1.6s ease-in-out infinite 0.3s; }
-    .eq4 { transform-origin: 672px 248px; animation: eqA 1.25s ease-in-out infinite 0.45s; }
-    .eq5 { transform-origin: 682px 248px; animation: eqB 1.5s ease-in-out infinite 0.1s; }
-    .eq6 { transform-origin: 692px 248px; animation: eqC 1.2s ease-in-out infinite 0.35s; }
-    .eq7 { transform-origin: 702px 248px; animation: eqA 1.55s ease-in-out infinite 0.2s; }
-    .eq8 { transform-origin: 712px 248px; animation: eqB 1.3s ease-in-out infinite 0.5s; }
-    .eq9 { transform-origin: 722px 248px; animation: eqC 1.45s ease-in-out infinite 0.05s; }
-    .eq10 { transform-origin: 732px 248px; animation: eqA 1.15s ease-in-out infinite 0.28s; }
-    .eq11 { transform-origin: 742px 248px; animation: eqB 1.6s ease-in-out infinite 0.4s; }
-    .eq12 { transform-origin: 752px 248px; animation: eqC 1.35s ease-in-out infinite 0.12s; }
-    .eq13 { transform-origin: 762px 248px; animation: eqA 1.5s ease-in-out infinite 0.32s; }
-    .eq14 { transform-origin: 772px 248px; animation: eqB 1.2s ease-in-out infinite 0.08s; }
-    .eq15 { transform-origin: 782px 248px; animation: eqC 1.4s ease-in-out infinite 0.44s; }
-    .eq16 { transform-origin: 792px 248px; animation: eqA 1.3s ease-in-out infinite 0.18s; }
-    .eq17 { transform-origin: 802px 248px; animation: eqB 1.55s ease-in-out infinite 0.38s; }
-    .eq18 { transform-origin: 812px 248px; animation: eqC 1.25s ease-in-out infinite 0.22s; }
-    .eq19 { transform-origin: 822px 248px; animation: eqA 1.45s ease-in-out infinite 0.48s; }
-    .eq20 { transform-origin: 832px 248px; animation: eqB 1.15s ease-in-out infinite 0.14s; }
-    .eq21 { transform-origin: 842px 248px; animation: eqC 1.5s ease-in-out infinite 0.26s; }
+    .spark1 { animation: twinkle 2.8s ease-in-out infinite; }
+    .spark2 { animation: twinkle 3.4s ease-in-out infinite 1.1s; }
+    .spark3 { animation: twinkle 2.4s ease-in-out infinite 0.5s; }
+
+    .cmd1 { animation: cycle1 12s ease-in-out infinite; }
+    .cmd2 { animation: cycle2 12s ease-in-out infinite; }
+    .cmd3 { animation: cycle3 12s ease-in-out infinite; }
 
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
-    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4.5px); } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.15; } 50% { opacity: 1; } }
 
-    @keyframes eqA { 0%, 100% { transform: scaleY(0.32); } 50% { transform: scaleY(1.0); } }
-    @keyframes eqB { 0%, 100% { transform: scaleY(0.55); } 40% { transform: scaleY(0.25); } 75% { transform: scaleY(0.95); } }
-    @keyframes eqC { 0%, 100% { transform: scaleY(0.28); } 35% { transform: scaleY(0.88); } 70% { transform: scaleY(0.45); } }
+    @keyframes cycle1 {
+      0%, 28% { opacity: 1; transform: translateY(0px); }
+      33%, 95% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes cycle2 {
+      0%, 30% { opacity: 0; transform: translateY(8px); }
+      35%, 61% { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes cycle3 {
+      0%, 63% { opacity: 0; transform: translateY(8px); }
+      68%, 94% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
   ]]></style>
 
   <g clip-path="url(#frame-clip)">
-    <!-- Base obsidian gradient -->
-    <rect x="0" y="0" width="900" height="320" fill="url(#bg-grad)"/>
-    <!-- Dot grid -->
-    <rect x="0" y="0" width="900" height="320" fill="url(#dot-grid)"/>
+    <!-- Base obsidian black -->
+    <rect x="0" y="0" width="900" height="330" fill="url(#bg-grad)"/>
+    <!-- Crisp dot grid -->
+    <rect x="0" y="0" width="900" height="330" fill="url(#dot-grid)"/>
 
-    <!-- Breathing ambient purple & crimson glows -->
-    <circle cx="150" cy="110" r="210" fill="url(#glow-purple)">
-      <animate attributeName="cx" values="140;190;140" dur="14s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="105;135;105" dur="14s" repeatCount="indefinite"/>
+    <!-- Breathing ambient crimson & white glows -->
+    <circle cx="145" cy="130" r="205" fill="url(#glow-white)">
+      <animate attributeName="cx" values="135;180;135" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="120;150;120" dur="14s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="760" cy="240" r="230" fill="url(#glow-red)">
-      <animate attributeName="cx" values="770;720;770" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="245;205;245" dur="16s" repeatCount="indefinite"/>
+    <circle cx="770" cy="245" r="245" fill="url(#glow-red)">
+      <animate attributeName="cx" values="785;730;785" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="250;210;250" dur="15s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="480" cy="20" r="170" fill="url(#glow-purple)" opacity="0.55"/>
+    <circle cx="470" cy="18" r="170" fill="url(#glow-red)" opacity="0.45"/>
 
-    <!-- Top glowing accent hairline + animated scan sweep -->
+    <!-- Top glowing accent hairline + animated white scan sweep -->
     <rect x="0" y="0" width="900" height="2.5" fill="url(#accent-bar)"/>
     <rect x="-180" y="0" width="180" height="2.5" fill="url(#shimmer-grad)">
-      <animate attributeName="x" values="-180;920" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="-180;920" dur="4.2s" repeatCount="indefinite"/>
     </rect>
 
     <!-- Sleek App Chrome Bar -->
-    <rect x="0" y="2.5" width="900" height="38" fill="#0c0914" fill-opacity="0.72"/>
-    <line x1="0" y1="40.5" x2="900" y2="40.5" stroke="#261c3d" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="0" y="2.5" width="900" height="38" fill="#09090c" fill-opacity="0.82"/>
+    <line x1="0" y1="40.5" x2="900" y2="40.5" stroke="#222228" stroke-width="1"/>
 
-    <!-- Window traffic lights (violet / crimson / slate theme) -->
-    <circle cx="24" cy="21.5" r="5" fill="#f43f5e" fill-opacity="0.85"/>
-    <circle cx="42" cy="21.5" r="5" fill="#a855f7" fill-opacity="0.85"/>
-    <circle cx="60" cy="21.5" r="5" fill="#4c3f6e" fill-opacity="0.9"/>
+    <!-- Window traffic lights (crimson / crisp white / graphite) -->
+    <circle cx="24" cy="21.5" r="5" fill="#ff2a47"/>
+    <circle cx="42" cy="21.5" r="5" fill="#f4f4f5" fill-opacity="0.9"/>
+    <circle cx="60" cy="21.5" r="5" fill="#3f3f46"/>
 
     <!-- Chrome path breadcrumb -->
-    <rect x="86" y="11" width="196" height="21" rx="6" fill="#141023" stroke="#2a2042" stroke-width="1"/>
-    <text x="98" y="25" class="mono" font-size="10.5" fill="#9d95b5">~/dev/<tspan fill="#e9d5ff" font-weight="600">sicklesako</tspan></text>
+    <rect x="86" y="10.5" width="154" height="22" rx="6" fill="#121216" stroke="#27272e" stroke-width="1"/>
+    <text x="98" y="25" class="mono" font-size="10.5" fill="#71717a">~/<tspan fill="#ffffff" font-weight="600">sicklesako</tspan></text>
 
     <!-- Right status pill in header -->
-    <rect x="708" y="10.5" width="166" height="22" rx="11" fill="#181026" stroke="#3b1d45" stroke-width="1"/>
-    <circle cx="723" cy="21.5" r="3.5" fill="#f43f5e" class="pulse-dot" filter="url(#soft-glow)"/>
-    <text x="734" y="25" class="mono" font-size="9.8" font-weight="600" fill="#e9d5ff" letter-spacing="0.6">BUILDING · SHIPPING</text>
+    <rect x="700" y="10.5" width="174" height="22" rx="11" fill="#140c0f" stroke="#4c1520" stroke-width="1"/>
+    <circle cx="715" cy="21.5" r="3.5" fill="#ff2a47" class="pulse-dot" filter="url(#red-glow)"/>
+    <text x="726" y="25" class="mono" font-size="9.5" font-weight="600" fill="#f4f4f5" letter-spacing="0.6">STILL LEARNING · LIVE</text>
 
-    <!-- LEFT: Custom Geometric Sickle Emblem with Animated Orbital Rings -->
-    <circle cx="106" cy="175" r="76" fill="url(#emblem-halo)"/>
+    <!-- LEFT: Custom Geometric Sickle Emblem (Crisp White + Electric Red) -->
+    <circle cx="104" cy="182" r="76" fill="url(#emblem-halo)"/>
+
+    <!-- Playful twinkling micro-sparks -->
+    <g class="spark1" fill="#ffffff">
+      <rect x="38" y="114" width="3" height="3" rx="0.8"/>
+    </g>
+    <g class="spark2" fill="#ff2a47">
+      <rect x="164" y="118" width="3.5" height="3.5" rx="0.8"/>
+    </g>
+    <g class="spark3" fill="#38bdf8">
+      <rect x="160" y="244" width="3" height="3" rx="0.8"/>
+    </g>
 
     <!-- Outer dashed orbital ring -->
     <g class="spin-slow">
-      <circle cx="106" cy="175" r="62" fill="none" stroke="url(#ring-grad)" stroke-width="1.2" stroke-dasharray="6 7"/>
-      <circle cx="168" cy="175" r="3.2" fill="#f43f5e" filter="url(#soft-glow)"/>
-      <circle cx="44" cy="175" r="2.4" fill="#a855f7"/>
+      <circle cx="104" cy="182" r="62" fill="none" stroke="url(#ring-grad)" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <circle cx="166" cy="182" r="3.4" fill="#ff2a47" filter="url(#red-glow)"/>
+      <circle cx="42" cy="182" r="2.6" fill="#38bdf8"/>
     </g>
 
-    <!-- Inner counter-rotating subtle ring -->
+    <!-- Inner counter-rotating ring -->
     <g class="spin-rev">
-      <circle cx="106" cy="175" r="49" fill="none" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="22 14 4 14"/>
+      <circle cx="104" cy="182" r="49" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="22 14 4 14"/>
     </g>
 
-    <!-- Dark obsidian badge disc + interlocking dual-crescent S-blade emblem (matches avatar) -->
-    <g class="float-emblem">
-      <circle cx="106" cy="175" r="41" fill="url(#blade-inner)" stroke="#352554" stroke-width="1.2"/>
-      <!-- Upper-left violet crescent sickle blade -->
+    <!-- Dark carbon badge disc + interlocking dual-crescent S-blade emblem -->
+    <g class="float-emblem" transform="translate(-2, 7)">
+      <circle cx="106" cy="175" r="41" fill="url(#blade-inner)" stroke="#2e2e36" stroke-width="1.2"/>
+      <!-- Upper-left crisp white crescent sickle blade -->
       <path d="M 118 144 C 95 143, 77 159, 79 180 C 81 196, 97 204, 114 195 C 101 195, 92 187, 92 175 C 92 161, 103 150, 118 144 Z"
-            fill="#191326" stroke="#a855f7" stroke-width="2.2" stroke-linejoin="round" filter="url(#soft-glow)"/>
+            fill="#141418" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" filter="url(#white-glow)"/>
       <path d="M 113 149 C 97 152, 87 163, 88 176 C 89 186, 97 192, 108 193 C 99 189, 95 182, 95 174 C 95 163, 103 154, 113 149 Z"
-            fill="#a855f7" fill-opacity="0.28"/>
-      <!-- Lower-right crimson crescent sickle blade -->
+            fill="#ffffff" fill-opacity="0.22"/>
+      <!-- Lower-right electric crimson crescent sickle blade -->
       <path d="M 94 206 C 117 207, 135 191, 133 170 C 131 154, 115 146, 98 155 C 111 155, 120 163, 120 175 C 120 189, 109 200, 94 206 Z"
-            fill="#201019" stroke="#f43f5e" stroke-width="2.2" stroke-linejoin="round" filter="url(#soft-glow)"/>
+            fill="#1c0b10" stroke="#ff2a47" stroke-width="2.2" stroke-linejoin="round" filter="url(#red-glow)"/>
       <path d="M 99 201 C 115 198, 125 187, 124 174 C 123 164, 115 158, 104 157 C 113 161, 117 168, 117 176 C 117 187, 109 196, 99 201 Z"
-            fill="#f43f5e" fill-opacity="0.28"/>
+            fill="#ff2a47" fill-opacity="0.30"/>
     </g>
 
-    <!-- CENTER: Developer Identity & Clean Terminal Line -->
-    <text x="196" y="102" class="mono" font-size="11" font-weight="600" fill="#c084fc" letter-spacing="2.2">SOFTWARE &amp; SYSTEMS DEVELOPER</text>
+    <!-- CENTER: Honest Casual Identity & Cycling Playful Terminal -->
+    <text x="194" y="92" class="mono" font-size="10.5" font-weight="700" fill="#ff3b57" letter-spacing="2">LVL 01  &#xB7;  NEW TO THE CODE GRIND</text>
 
-    <text x="194" y="152" class="sans" font-size="44" font-weight="800" fill="url(#title-grad)" letter-spacing="-1.2">SickleSako</text>
+    <text x="192" y="141" class="sans" font-size="44" font-weight="800" fill="url(#title-grad)" letter-spacing="-1.3">SickleSako</text>
 
-    <text x="196" y="182" class="sans" font-size="13.5" font-weight="400" fill="#b4acc9">
-      Low-latency desktop apps, clean UI &amp; fast native tooling.
+    <text x="194" y="169" class="sans" font-size="13.2" font-weight="400" fill="#e4e4e7">
+      learning by building &#x2014; tinkering, making stuff faster,
+    </text>
+    <text x="194" y="188" class="sans" font-size="13.2" font-weight="400" fill="#a1a1aa">
+      and trying to contribute to cool things along the way.
     </text>
 
-    <!-- Clean capability chips -->
-    <g transform="translate(196, 200)">
-      <rect x="0" y="0" width="96" height="24" rx="6" fill="#171029" stroke="#4c2882" stroke-width="1"/>
-      <circle cx="13" cy="12" r="3" fill="#a855f7"/>
-      <text x="23" y="15.8" class="mono" font-size="10.5" font-weight="600" fill="#e9d5ff">Rust</text>
+    <!-- Playful minimal vibe chips -->
+    <g transform="translate(194, 206)">
+      <rect x="0" y="0" width="104" height="24" rx="6" fill="#170b0f" stroke="#5c1623" stroke-width="1"/>
+      <circle cx="13" cy="12" r="3" fill="#ff2a47"/>
+      <text x="23" y="15.8" class="mono" font-size="10.2" font-weight="600" fill="#ffe4e6">tinkering</text>
 
-      <rect x="104" y="0" width="118" height="24" rx="6" fill="#1e0f1d" stroke="#7f1d3a" stroke-width="1"/>
-      <circle cx="117" cy="12" r="3" fill="#f43f5e"/>
-      <text x="127" y="15.8" class="mono" font-size="10.5" font-weight="600" fill="#fecdd3">TypeScript</text>
+      <rect x="112" y="0" width="110" height="24" rx="6" fill="#141418" stroke="#36363f" stroke-width="1"/>
+      <circle cx="125" cy="12" r="3" fill="#ffffff"/>
+      <text x="135" y="15.8" class="mono" font-size="10.2" font-weight="600" fill="#f4f4f5">optimizing</text>
 
-      <rect x="230" y="0" width="144" height="24" rx="6" fill="#151024" stroke="#3b265e" stroke-width="1"/>
-      <circle cx="243" cy="12" r="3" fill="#c084fc"/>
-      <text x="253" y="15.8" class="mono" font-size="10.5" font-weight="600" fill="#ddd6fe">Native Desktop</text>
+      <rect x="230" y="0" width="104" height="24" rx="6" fill="#0d141c" stroke="#1e3a52" stroke-width="1"/>
+      <circle cx="243" cy="12" r="3" fill="#38bdf8"/>
+      <text x="253" y="15.8" class="mono" font-size="10.2" font-weight="600" fill="#e0f2fe">shipping</text>
     </g>
 
-    <!-- Sleek CLI command bar -->
-    <rect x="196" y="242" width="388" height="36" rx="8" fill="#0b0813" stroke="#281d40" stroke-width="1"/>
-    <text x="212" y="264" class="mono" font-size="11.5" fill="#f43f5e" font-weight="700">&#x276F;</text>
-    <text x="228" y="264" class="mono" font-size="11.2" fill="#e2dcf2">cargo build <tspan fill="#a855f7">--release</tspan> <tspan fill="#9d95b5">--minimal-overhead</tspan></text>
-    <rect x="492" y="253" width="7.5" height="14" rx="1.5" fill="#f43f5e" class="blink-cursor"/>
+    <!-- Playful Animated Cycling Terminal Bar -->
+    <rect x="194" y="246" width="392" height="38" rx="8" fill="#070709" stroke="#26262e" stroke-width="1"/>
+    <text x="209" y="269" class="mono" font-size="11.5" fill="#ff2a47" font-weight="700">&#x276F;</text>
 
-    <!-- RIGHT: Floating Obsidian Studio UI Panel -->
-    <rect x="614" y="64" width="256" height="222" rx="12" fill="url(#card-bg)" stroke="#2e214a" stroke-width="1"/>
+    <g clip-path="url(#term-clip)">
+      <g class="cmd1">
+        <text x="226" y="269" class="mono" font-size="11" fill="#f4f4f5">git commit <tspan fill="#a1a1aa">-m</tspan> <tspan fill="#ff5c72">"ok THIS time it's faster"</tspan></text>
+      </g>
+      <g class="cmd2">
+        <text x="226" y="269" class="mono" font-size="11" fill="#f4f4f5">cargo run <tspan fill="#38bdf8">--release</tspan> <tspan fill="#71717a"># please compile</tspan></text>
+      </g>
+      <g class="cmd3">
+        <text x="226" y="269" class="mono" font-size="11" fill="#f4f4f5">break it <tspan fill="#ff2a47">&#x2192;</tspan> fix it <tspan fill="#38bdf8">&#x2192;</tspan> <tspan fill="#d4d4d8">ship it</tspan></text>
+      </g>
+    </g>
+
+    <!-- Dedicated blinking terminal cursor block (fixed right side, zero overlap) -->
+    <rect x="566" y="258" width="7" height="14" rx="1.5" fill="#ff2a47" class="blink-fast"/>
+
+    <!-- RIGHT: Playful Mini Arcade Console Panel -->
+    <rect x="612" y="60" width="262" height="246" rx="12" fill="url(#card-bg)" stroke="#27272f" stroke-width="1"/>
     <g clip-path="url(#mini-card-clip)">
-      <rect x="614" y="64" width="256" height="2" fill="url(#bar-mix)"/>
+      <rect x="612" y="60" width="262" height="2" fill="url(#bar-white-red)"/>
     </g>
 
     <!-- Panel header -->
-    <text x="630" y="88" class="mono" font-size="10" font-weight="700" fill="#e9d5ff" letter-spacing="1.2">DEV TELEMETRY</text>
-    <rect x="795" y="76" width="60" height="17" rx="8.5" fill="#231024" stroke="#6b1d3d" stroke-width="1"/>
-    <circle cx="806" cy="84.5" r="2.5" fill="#f43f5e" class="pulse-dot"/>
-    <text x="814" y="88" class="mono" font-size="8.8" font-weight="700" fill="#fda4af">LIVE</text>
-    <line x1="630" y1="100" x2="854" y2="100" stroke="#231a38" stroke-width="1"/>
+    <text x="628" y="84" class="mono" font-size="9.8" font-weight="700" fill="#ffffff" letter-spacing="1.2">MINI ARCADE</text>
+    <rect x="802" y="71.5" width="58" height="17" rx="8.5" fill="#1a0b10" stroke="#6b1627" stroke-width="1"/>
+    <circle cx="813" cy="80" r="2.5" fill="#ff2a47" class="pulse-dot"/>
+    <text x="821" y="83.5" class="mono" font-size="8.6" font-weight="700" fill="#fda4af">PLAY</text>
+    <line x1="628" y1="95" x2="858" y2="95" stroke="#1f1f26" stroke-width="1"/>
 
-    <!-- Animated Focus Meters -->
-    <text x="630" y="121" class="mono" font-size="9.5" fill="#a89ec2">SYSTEMS &amp; RUST</text>
-    <text x="854" y="121" class="mono" font-size="9.5" fill="#d8b4fe" text-anchor="end">94%</text>
-    <rect x="630" y="127" width="224" height="5" rx="2.5" fill="#1b142c"/>
-    <rect x="630" y="127" width="210" height="5" rx="2.5" fill="url(#bar-purple)">
-      <animate attributeName="width" values="198;214;198" dur="6s" repeatCount="indefinite"/>
-    </rect>
+    <!-- Live Animated Mini Pong Screen -->
+    <g clip-path="url(#pong-clip)">
+      <rect x="626" y="104" width="234" height="96" fill="#050507"/>
+      <rect x="626" y="104" width="234" height="96" fill="url(#crt-lines)"/>
 
-    <text x="630" y="151" class="mono" font-size="9.5" fill="#a89ec2">LOW-LATENCY MEDIA</text>
-    <text x="854" y="151" class="mono" font-size="9.5" fill="#fda4af" text-anchor="end">91%</text>
-    <rect x="630" y="157" width="224" height="5" rx="2.5" fill="#1b142c"/>
-    <rect x="630" y="157" width="202" height="5" rx="2.5" fill="url(#bar-red)">
-      <animate attributeName="width" values="192;208;192" dur="7.2s" repeatCount="indefinite"/>
-    </rect>
+      <!-- Dashed center net -->
+      <line x1="743" y1="112" x2="743" y2="194" stroke="#27272f" stroke-width="1.5" stroke-dasharray="3 4"/>
 
-    <text x="630" y="181" class="mono" font-size="9.5" fill="#a89ec2">UI &amp; INTERACTION</text>
-    <text x="854" y="181" class="mono" font-size="9.5" fill="#e9d5ff" text-anchor="end">89%</text>
-    <rect x="630" y="187" width="224" height="5" rx="2.5" fill="#1b142c"/>
-    <rect x="630" y="187" width="196" height="5" rx="2.5" fill="url(#bar-mix)">
-      <animate attributeName="width" values="188;204;188" dur="5.6s" repeatCount="indefinite"/>
-    </rect>
+      <!-- Minimal pixel scoreboard -->
+      <text x="729" y="121" class="mono" font-size="9.5" font-weight="700" fill="#ffffff" fill-opacity="0.7" text-anchor="end">07</text>
+      <text x="757" y="121" class="mono" font-size="9.5" font-weight="700" fill="#ff3b57" fill-opacity="0.85" text-anchor="start">07</text>
 
-    <!-- Animated Signal / Waveform Visualizer -->
-    <rect x="630" y="206" width="224" height="64" rx="8" fill="#090710" stroke="#221936" stroke-width="1"/>
-    <text x="640" y="220" class="mono" font-size="8.2" fill="#7c7199" letter-spacing="1">SIGNAL · 120 HZ</text>
-    <text x="844" y="220" class="mono" font-size="8.2" fill="#f43f5e" text-anchor="end">0.4 ms</text>
+      <!-- Left Paddle (Crisp White) -->
+      <rect x="638" y="124" width="4" height="24" rx="2" fill="#ffffff" filter="url(#white-glow)">
+        <animate attributeName="y" values="124;138;146;150;156;148;134;128;124" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
+      </rect>
 
-    <!-- 21 Equalizer Bars -->
-    <g>
-      <rect x="640" y="226" width="4.5" height="34" rx="2" fill="#7c3aed" class="eq1"/>
-      <rect x="650" y="226" width="4.5" height="34" rx="2" fill="#8b5cf6" class="eq2"/>
-      <rect x="660" y="226" width="4.5" height="34" rx="2" fill="#9333ea" class="eq3"/>
-      <rect x="670" y="226" width="4.5" height="34" rx="2" fill="#a855f7" class="eq4"/>
-      <rect x="680" y="226" width="4.5" height="34" rx="2" fill="#a855f7" class="eq5"/>
-      <rect x="690" y="226" width="4.5" height="34" rx="2" fill="#c084fc" class="eq6"/>
-      <rect x="700" y="226" width="4.5" height="34" rx="2" fill="#d946ef" class="eq7"/>
-      <rect x="710" y="226" width="4.5" height="34" rx="2" fill="#ec4899" class="eq8"/>
-      <rect x="720" y="226" width="4.5" height="34" rx="2" fill="#f43f5e" class="eq9"/>
-      <rect x="730" y="226" width="4.5" height="34" rx="2" fill="#fb7185" class="eq10"/>
-      <rect x="740" y="226" width="4.5" height="34" rx="2" fill="#e11d48" class="eq11"/>
-      <rect x="750" y="226" width="4.5" height="34" rx="2" fill="#f43f5e" class="eq12"/>
-      <rect x="760" y="226" width="4.5" height="34" rx="2" fill="#ec4899" class="eq13"/>
-      <rect x="770" y="226" width="4.5" height="34" rx="2" fill="#d946ef" class="eq14"/>
-      <rect x="780" y="226" width="4.5" height="34" rx="2" fill="#c084fc" class="eq15"/>
-      <rect x="790" y="226" width="4.5" height="34" rx="2" fill="#a855f7" class="eq16"/>
-      <rect x="800" y="226" width="4.5" height="34" rx="2" fill="#9333ea" class="eq17"/>
-      <rect x="810" y="226" width="4.5" height="34" rx="2" fill="#c026d3" class="eq18"/>
-      <rect x="820" y="226" width="4.5" height="34" rx="2" fill="#e11d48" class="eq19"/>
-      <rect x="830" y="226" width="4.5" height="34" rx="2" fill="#f43f5e" class="eq20"/>
-      <rect x="840" y="226" width="4.5" height="34" rx="2" fill="#a855f7" class="eq21"/>
+      <!-- Right Paddle (Electric Crimson Red) -->
+      <rect x="844" y="140" width="4" height="24" rx="2" fill="#ff2a47" filter="url(#red-glow)">
+        <animate attributeName="y" values="146;144;140;136;130;124;120;132;146" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Ball motion trail (subtle red echo) -->
+      <circle cx="646" cy="136" r="3" fill="#ff2a47" fill-opacity="0.35">
+        <animate attributeName="cx" values="646;743;840;743;646;743;840;743;646" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" begin="-0.12s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="136;192;152;114;168;192;132;114;136" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" begin="-0.12s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Pong Ball (Crisp White + Crimson Aura) -->
+      <circle cx="646" cy="136" r="3.4" fill="#ffffff" filter="url(#red-glow)">
+        <animate attributeName="cx" values="646;743;840;743;646;743;840;743;646" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="136;192;152;114;168;192;132;114;136" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Tiny corner label -->
+      <text x="635" y="194" class="mono" font-size="7.5" fill="#52525b" letter-spacing="0.8">P1</text>
+      <text x="851" y="194" class="mono" font-size="7.5" fill="#7f1d1d" text-anchor="end" letter-spacing="0.8">CPU</text>
     </g>
+    <rect x="626" y="104" width="234" height="96" rx="8" fill="none" stroke="#23232b" stroke-width="1"/>
+
+    <!-- Playful Honest Stat Bars -->
+    <text x="628" y="220" class="mono" font-size="9" fill="#a1a1aa">CURIOSITY</text>
+    <text x="858" y="220" class="mono" font-size="9" fill="#ffffff" text-anchor="end">100%</text>
+    <rect x="628" y="226" width="230" height="5" rx="2.5" fill="#18181d"/>
+    <rect x="628" y="226" width="222" height="5" rx="2.5" fill="url(#bar-white-red)">
+      <animate attributeName="width" values="214;230;214" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="628" y="250" class="mono" font-size="9" fill="#a1a1aa">BREAKING STUFF</text>
+    <text x="858" y="250" class="mono" font-size="9" fill="#ff5c72" text-anchor="end">99%</text>
+    <rect x="628" y="256" width="230" height="5" rx="2.5" fill="#18181d"/>
+    <rect x="628" y="256" width="212" height="5" rx="2.5" fill="url(#bar-red)">
+      <animate attributeName="width" values="196;224;196" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="628" y="280" class="mono" font-size="9" fill="#a1a1aa">FIGURING IT OUT</text>
+    <text x="858" y="280" class="mono" font-size="9" fill="#38bdf8" text-anchor="end">DAILY</text>
+    <rect x="628" y="286" width="230" height="5" rx="2.5" fill="#18181d"/>
+    <rect x="628" y="286" width="178" height="5" rx="2.5" fill="url(#bar-ice)">
+      <animate attributeName="width" values="145;215;145" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
   <!-- Crisp outer border -->
-  <rect x="0.5" y="0.5" width="899" height="319" rx="15.5" fill="none" stroke="#2d2047" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="329" rx="15.5" fill="none" stroke="#26262e" stroke-width="1"/>
 </svg>

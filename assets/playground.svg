@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 102" width="900" height="102" role="img" aria-label="Animated Bug-Chasing Mini Snake">
+  <defs>
+    <linearGradient id="pg-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#09090c"/>
+      <stop offset="50%" stop-color="#0e0b0e"/>
+      <stop offset="100%" stop-color="#09090c"/>
+    </linearGradient>
+
+    <linearGradient id="pg-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2a47" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#ff2a47" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- 36x4 Dot-Matrix Grid (pitch 24x14, cells 11x11) -->
+    <pattern id="matrix-grid" x="24" y="36" width="24" height="14" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="11" height="11" rx="2.5" fill="#15151b" stroke="#1e1e26" stroke-width="0.6"/>
+    </pattern>
+
+    <clipPath id="pg-clip">
+      <rect x="0" y="0" width="900" height="102" rx="14"/>
+    </clipPath>
+
+    <filter id="snk-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .pulse { animation: p 1.8s ease-in-out infinite; }
+    @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  ]]></style>
+
+  <g clip-path="url(#pg-clip)">
+    <rect x="0" y="0" width="900" height="102" fill="url(#pg-bg)"/>
+    <rect x="0" y="0" width="900" height="1.5" fill="url(#pg-top)"/>
+
+    <!-- Mini Header -->
+    <text x="24" y="23" class="mono" font-size="9.2" font-weight="700" fill="#a1a1aa" letter-spacing="1.4">
+      BUG CHASER  <tspan fill="#52525b">&#xB7;</tspan>  <tspan fill="#ffffff">MINI SNAKE</tspan>
+    </text>
+    <circle cx="825" cy="19.5" r="2.8" fill="#ff2a47" class="pulse" filter="url(#snk-glow)"/>
+    <text x="876" y="23" class="mono" font-size="9" font-weight="700" fill="#ff5c72" text-anchor="end" letter-spacing="1">PLAYING</text>
+
+    <!-- Background Matrix Grid (36 cols x 4 rows) -->
+    <rect x="24" y="36" width="852" height="53" fill="url(#matrix-grid)"/>
+
+    <!-- Scattered subtle glowing "bugs" along the snake's path that vanish as eaten and respawn -->
+    <!-- Bug 1 at col 6 (x=168), row 0 (y=36) -> hit around t=0.14 -->
+    <rect x="168" y="36" width="11" height="11" rx="2.5" fill="#38bdf8" filter="url(#snk-glow)">
+      <animate attributeName="opacity" values="0.95;0.95;0;0;0.95" keyTimes="0;0.13;0.15;0.75;0.82" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bug 2 at col 14 (x=360), row 2 (y=64) -> hit around t=0.39 -->
+    <rect x="360" y="64" width="11" height="11" rx="2.5" fill="#ffffff" filter="url(#snk-glow)">
+      <animate attributeName="opacity" values="0.95;0.95;0;0;0.95" keyTimes="0;0.37;0.40;0.85;0.92" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bug 3 at col 23 (x=576), row 1 (y=50) -> hit around t=0.63 -->
+    <rect x="576" y="50" width="11" height="11" rx="2.5" fill="#ff2a47" filter="url(#snk-glow)">
+      <animate attributeName="opacity" values="0.95;0.95;0;0;0.95" keyTimes="0;0.61;0.64;0.92;0.98" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bug 4 at col 31 (x=768), row 3 (y=78) -> hit around t=0.86 -->
+    <rect x="768" y="78" width="11" height="11" rx="2.5" fill="#38bdf8" filter="url(#snk-glow)">
+      <animate attributeName="opacity" values="0.95;0.95;0;0;0.95" keyTimes="0;0.84;0.87;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Winding Snake Path across Matrix Track Centers (y = 41.5, 55.5, 69.5, 83.5) -->
+    <!-- Tail Segment 5 (dim crimson) -->
+    <rect x="-5.5" y="-5.5" width="11" height="11" rx="2.5" fill="#7f1d1d" fill-opacity="0.55">
+      <animateMotion dur="10s" begin="-0.72s" repeatCount="indefinite"
+        path="M 29.5 41.5 L 221.5 41.5 L 221.5 69.5 L 437.5 69.5 L 437.5 55.5 L 653.5 55.5 L 653.5 83.5 L 869.5 83.5"/>
+    </rect>
+    <!-- Tail Segment 4 -->
+    <rect x="-5.5" y="-5.5" width="11" height="11" rx="2.5" fill="#b91c1c" fill-opacity="0.72">
+      <animateMotion dur="10s" begin="-0.54s" repeatCount="indefinite"
+        path="M 29.5 41.5 L 221.5 41.5 L 221.5 69.5 L 437.5 69.5 L 437.5 55.5 L 653.5 55.5 L 653.5 83.5 L 869.5 83.5"/>
+    </rect>
+    <!-- Tail Segment 3 -->
+    <rect x="-5.5" y="-5.5" width="11" height="11" rx="2.5" fill="#dc2626" fill-opacity="0.88">
+      <animateMotion dur="10s" begin="-0.36s" repeatCount="indefinite"
+        path="M 29.5 41.5 L 221.5 41.5 L 221.5 69.5 L 437.5 69.5 L 437.5 55.5 L 653.5 55.5 L 653.5 83.5 L 869.5 83.5"/>
+    </rect>
+    <!-- Tail Segment 2 (bright crimson) -->
+    <rect x="-5.5" y="-5.5" width="11" height="11" rx="2.5" fill="#ff2a47" filter="url(#snk-glow)">
+      <animateMotion dur="10s" begin="-0.18s" repeatCount="indefinite"
+        path="M 29.5 41.5 L 221.5 41.5 L 221.5 69.5 L 437.5 69.5 L 437.5 55.5 L 653.5 55.5 L 653.5 83.5 L 869.5 83.5"/>
+    </rect>
+    <!-- Snake Head (crisp white + crimson glow) -->
+    <rect x="-5.5" y="-5.5" width="11" height="11" rx="2.5" fill="#ffffff" filter="url(#snk-glow)">
+      <animateMotion dur="10s" begin="0s" repeatCount="indefinite"
+        path="M 29.5 41.5 L 221.5 41.5 L 221.5 69.5 L 437.5 69.5 L 437.5 55.5 L 653.5 55.5 L 653.5 83.5 L 869.5 83.5"/>
+    </rect>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="101" rx="13.5" fill="none" stroke="#26262e" stroke-width="1"/>
+</svg>
