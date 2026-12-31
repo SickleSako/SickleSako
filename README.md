@@ -1,27 +1,23 @@
-<div align="center">
-  <img alt="SickleSako — Learning by building, tinkering, and optimizing" src="./assets/hero.svg" width="900" />
-</div>
+# SickleSako
 
-<br />
+Building fast local tools, tweaking Windows, and shipping whatever I need along the way.
 
-<div align="center">
-  <a href="https://github.com/SickleSako/ghost-desk"><img alt="Ghost Desk &amp; What I'm Messing With" src="./assets/projects.svg" width="900" /></a>
-</div>
+---
 
-<br />
+### Projects
 
-<div align="center">
-  <img alt="Bug Chaser — Mini Snake" src="./assets/playground.svg" width="900" />
-</div>
+| Repo | Stack | What it does |
+| --- | --- | --- |
+| [**ghost-desk**](https://github.com/SickleSako/ghost-desk) | Rust | Low-latency, zero-background-impact remote desktop & audio mesh over Tailscale & SSH (Windows, macOS, Linux). |
+| [**t3-cache-hud**](https://github.com/SickleSako/t3-cache-hud) | Rust | Lightweight 120 FPS OLED circular prompt-cache countdown pod for T3 Code on Windows. |
+| [**TapCorrect**](https://github.com/SickleSako/TapCorrect) | C++ | Phone-style autocorrect for Windows (English & German) across every app — runs completely locally. |
+| [**jord**](https://github.com/SickleSako/jord) | TypeScript | Client for chatting with your own Hermes instance on Windows, iPhone, iPad, and the web. |
 
-<br />
+### Currently into
 
-<div align="center">
-  <a href="https://github.com/SickleSako/ghost-desk"><img alt="Ghost Desk" src="./assets/pill-ghost-desk.svg" height="34" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/SickleSako?tab=repositories"><img alt="Repositories" src="./assets/pill-repos.svg" height="34" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/SickleSako?tab=stars"><img alt="Stars" src="./assets/pill-stars.svg" height="34" /></a>
-</div>
+- **Languages:** Rust, C++, TypeScript, Python, PowerShell
+- **Focus:** native Windows tooling, low-latency streaming & audio pipelines, performance tuning, open source
 
-<br />
+---
 
-<div align="center">
-  <img alt="SickleSako Footer" src="./assets/footer.svg" width="900" />
-</div>
+[Repositories](https://github.com/SickleSako?tab=repositories) · [Stars](https://github.com/SickleSako?tab=stars)
