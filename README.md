@@ -4,7 +4,12 @@ Building fast local tools, tweaking Windows, and shipping whatever I need along 
 
 ---
 
-### Projects
+### Highlights
+
+- **[glint](https://github.com/SickleSako/glint)** (`Rust`) — Ultra-fast native Windows 11 screenshot, screen recording, OCR, and color picker app built with DirectComposition & Direct2D. Runs completely locally.
+- **[local-ai-studio](https://github.com/SickleSako/local-ai-studio)** (`Tauri v2 · Rust · Python`) — Offline Windows studio & loopback MCP bridge for local 12B AI humanization (Humanizer-12B, Smaug-Humanizer) and multi-detector verification (Mesmer 4B/9B, Desklib Academic), with preservation guardrails and non-destructive `.docx` processing.
+
+### Other Projects
 
 | Repo | Stack | What it does |
 | --- | --- | --- |
@@ -16,7 +21,7 @@ Building fast local tools, tweaking Windows, and shipping whatever I need along 
 ### Currently into
 
 - **Languages:** Rust, C++, TypeScript, Python, PowerShell
-- **Focus:** native Windows tooling, low-latency streaming & audio pipelines, performance tuning, open source
+- **Focus:** native Windows tooling, low-latency streaming & audio pipelines, local AI apps, performance tuning
 
 ---
 
